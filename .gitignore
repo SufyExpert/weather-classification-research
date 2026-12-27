@@ -1,0 +1,35 @@
+# Project reports, PDFs & Word documents
+*.docx
+~$*.docx
+*.pdf
+
+# Saved Keras / TensorFlow model weights (exported from Kaggle)
+*.keras
+*.h5
+*.hdf5
+*.pb
+*.weights.h5
+
+# Python & Jupyter artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments & secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
